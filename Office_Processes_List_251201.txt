@@ -1,4 +1,4 @@
-excel
+EXCEL
 graph
 groove
 infopath
@@ -15,4 +15,5 @@ setlang
 teams
 visio
 winproj
+
 winword
